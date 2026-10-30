@@ -4,7 +4,7 @@ Official Nintendo Switch homebrew downloads and automatic update channel.
 
 ## Install once
 
-Download **SystemBreach-1.2.0.zip** from [Releases](https://github.com/monster-hub14/SystemBreach-Releases/releases/latest). Close System Breach and copy the complete **switch** folder to your SD card root, merging/replacing files. Keep `/switch/SystemBreach/` and install every file. Launch **System Breach** from hbmenu as usual.
+Download **SystemBreach-VERSION.zip** (the latest version) from [Releases](https://github.com/monster-hub14/SystemBreach-Releases/releases/latest). Close System Breach and copy the complete **switch** folder to your SD card root, merging/replacing files. Keep `/switch/SystemBreach/` and install every file. Launch **System Breach** from hbmenu as usual.
 
 The installer adds a stable launcher and a verified game slot. Do not replace the launcher with the separate `SystemBreachGame.nro` asset; that file is for the updater.
 
